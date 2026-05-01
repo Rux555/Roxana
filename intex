@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Lumea pisicilor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🐱 Lumea fascinantă a pisicilor</h1>
+    <p>Eleganță, mister și personalitate</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#despre">Despre</a></li>
+        <li><a href="#comportament">Comportament</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#video">Video</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <section id="despre" class="card">
+        <h2>Despre pisici</h2>
+        <p>
+            Pisicile sunt animale 
+            <span class="verde">independente</span> și 
+            <span class="roz">inteligente</span>, apreciate pentru eleganța și comportamentul lor misterios.
+        </p>
+    </section>
+
+    <section id="comportament" class="card">
+        <h2>Comportament</h2>
+        <p>
+            Pisicile comunică prin sunete și limbaj corporal. Pot fi 
+            <span class="roz">afectuoase</span>, dar și foarte 
+            <span class="verde">independente</span>.
+        </p>
+    </section>
+
+    <article id="galerie" class="card">
+        <h2>Galerie foto</h2>
+
+        <img src="https://cdn2.thecatapi.com/images/MTY3ODIyMQ.jpg" alt="Pisică relaxată întinsă">
+
+        <img src="https://cdn2.thecatapi.com/images/MTY3ODIyNw.jpg" alt="Pisică jucăușă curioasă">
+
+        <p>Două exemple de pisici în momente diferite.</p>
+
+        <p>
+            Află mai multe despre pisici pe 
+            <a href="https://ro.wikipedia.org/wiki/Pisică" target="_blank">
+                Wikipedia
+            </a>.
+        </p>
+    </article>
+
+    <section id="video" class="card">
+        <h2>Video cu pisici</h2>
+
+        <iframe width="100%" height="315" 
+            src="https://www.youtube.com/embed/J---aiyznGQ" 
+            title="Video pisici"
+            frameborder="0" 
+            allowfullscreen>
+        </iframe>
+
+        <p>Un videoclip cu pisici amuzante.</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Realizat de: Roxanne</p>
+</footer>
+
+</body>
+</html>
